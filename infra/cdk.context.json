@@ -1,0 +1,37 @@
+{
+  "vpc-provider:account=036346596583:filter.isDefault=true:region=eu-north-1:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-0a2f29e001be2e574",
+    "vpcCidrBlock": "172.31.0.0/16",
+    "ownerAccountId": "036346596583",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": [
+          {
+            "subnetId": "subnet-0bb422a6a24d2f7e8",
+            "cidr": "172.31.16.0/20",
+            "availabilityZone": "eu-north-1a",
+            "routeTableId": "rtb-0c5ff5772b4f5a387"
+          },
+          {
+            "subnetId": "subnet-0dec5e5b6f970a935",
+            "cidr": "172.31.32.0/20",
+            "availabilityZone": "eu-north-1b",
+            "routeTableId": "rtb-0c5ff5772b4f5a387"
+          },
+          {
+            "subnetId": "subnet-08e451591d957f0ec",
+            "cidr": "172.31.0.0/20",
+            "availabilityZone": "eu-north-1c",
+            "routeTableId": "rtb-0c5ff5772b4f5a387"
+          }
+        ]
+      }
+    ]
+  },
+  "acknowledged-issue-numbers": [
+    34892
+  ]
+}
